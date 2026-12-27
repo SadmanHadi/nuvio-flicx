@@ -1,0 +1,18 @@
+{
+  "name": "Flicx",
+  "version": "1.0.0",
+  "scrapers": [
+    {
+      "id": "flicx",
+      "name": "Flicx",
+      "description": "Direct HLS streams (up to 4K) from Flicx (beamcube) for movies and TV series.",
+      "version": "1.0.0",
+      "author": "Sharif",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "providers/flicx.js",
+      "enabled": true,
+      "formats": ["hls"],
+      "contentLanguage": ["en"]
+    }
+  ]
+}
